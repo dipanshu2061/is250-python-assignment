@@ -27,4 +27,6 @@ print(f"Total bill: ${total:.2f}")
 # Closing message
 print("Thank you for using the tip calculator!")
 
+# End of Tip Calculator Project
+
 
