@@ -3,7 +3,7 @@
 # 2. Ask user for amount of tip % they want to add
 # 3. Calculate tip = bill * (percentage / 100)
 # 4. Calculate total = bill + tip
-# 5. Print tip and total
+# 5. Print tip and total rounded to two decimals
 
 # Tip Calculator Project
 # Ask the user for total bill amount
